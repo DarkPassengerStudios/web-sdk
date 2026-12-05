@@ -67,12 +67,12 @@
 
 		<UI>
 			{#snippet gameName()}
-				<UiGameName name="PIRATE'S PLUNDER" />
+				<UiGameName name="SKULL BAY SPINS" />
 			{/snippet}
 			{#snippet logo()}
 				<Text
 					anchor={{ x: 1, y: 0 }}
-					text="PIRATE'S PLUNDER"
+					text="SKULL BAY SPINS"
 					style={{
 						fontFamily: 'proxima-nova',
 						fontSize: REM * 1.5,

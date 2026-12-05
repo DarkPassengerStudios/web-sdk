@@ -1,9 +1,9 @@
-# Pirate's Plunder art sources
+# Skull Bay Spins art sources
 
 All the game art (symbols, backgrounds, reel frame, logo) is drawn as SVG in code:
 
-- `symbols.js` – the 8 symbols (W, S, H1–H3, L1–L3)
-- `scenes.js` – night-sea and sunset backgrounds, reel frame, logo
+- `symbols.cjs` – the 8 symbols (W, S, H1–H3, L1–L3)
+- `scenes.cjs` – night-sea and sunset backgrounds, reel frame, logo
 - `render.cjs` – renders everything to PNG with Playwright, plus a `_preview.png` contact sheet
 
 ```

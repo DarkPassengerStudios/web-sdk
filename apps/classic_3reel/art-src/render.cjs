@@ -1,6 +1,6 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
-const { S } = require('./symbols.js');
+const { S } = require('./symbols.cjs');
 // Usage: node render.cjs <output-folder> [symbols|scenes]
 // Then copy the PNGs into static/assets/sprites/pirate (backgrounds are saved there as .webp).
 const out = process.argv[2];
@@ -23,7 +23,7 @@ const glow = `<defs><radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offse
     await shoot(`${k.toLowerCase()}_win`, svg(glow + `<g transform="translate(128 128) scale(.92) translate(-128 -128)">${inner}</g>`), 256, 256);
   }
   if (!only || only === 'scenes') {
-    const scenes = require('./scenes.js');
+    const scenes = require('./scenes.cjs');
     for (const [k, v] of Object.entries(scenes)) await shoot(k, svg(v.svg, v.w, v.h), v.w, v.h);
   }
   // preview sheet

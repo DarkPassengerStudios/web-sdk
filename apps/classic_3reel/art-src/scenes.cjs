@@ -76,9 +76,9 @@ const logo = `
   <path d="M-22 -6 C -22 -36, 22 -36, 22 -6 C 22 8, 14 10, 13 18 L-13 18 C -14 10, -22 8, -22 -6 Z" fill="#f4efe2" stroke="${O}" stroke-width="4"/>
   <circle cx="-9" cy="-6" r="6" fill="${O}"/><circle cx="9" cy="-6" r="6" fill="${O}"/>
 </g>
-<text x="450" y="200" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="112" fill="url(#lg)" stroke="${O}" stroke-width="14" paint-order="stroke" letter-spacing="4">PIRATE'S</text>
+<text x="450" y="200" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="100" fill="url(#lg)" stroke="${O}" stroke-width="14" paint-order="stroke" letter-spacing="2">SKULL BAY</text>
 <path d="M120 236 L780 236 L750 276 L780 316 L120 316 L150 276 Z" fill="#c62828" stroke="${O}" stroke-width="8" stroke-linejoin="round"/>
-<text x="450" y="300" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="66" fill="#fff6d5" stroke="${O}" stroke-width="8" paint-order="stroke" letter-spacing="10">PLUNDER</text>`;
+<text x="450" y="300" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="66" fill="#fff6d5" stroke="${O}" stroke-width="8" paint-order="stroke" letter-spacing="12">SPINS</text>`;
 
 module.exports = {
   bg_base: { svg: base, w: 1920, h: 1080 },
